@@ -1,13 +1,17 @@
-# 嗷嗷衣橱 1.1.0（157）
+# 嗷嗷衣橱 1.1.0（161）
 
-[下载本次发布的安装包和校验清单](https://github.com/Jiaranbb/ootd/releases/tag/v1.1.0-157)
+[下载本次发布的安装包和校验清单](https://github.com/Jiaranbb/ootd/releases/tag/v1.1.0-161)
 
 | 设备 | 安装包 |
 | --- | --- |
-| Apple 芯片 Mac | [Mac Catalyst ZIP](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-157/OOTD-1.1.0-157-Mac.zip) |
-| iPhone 和 iPad | [通用 IPA](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-157/OOTD-1.1.0-157-iPhone-iPad.ipa) |
+| Apple 芯片 Mac | [Mac Catalyst ZIP](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-161/OOTD-1.1.0-161-Mac.zip) |
+| iPhone 和 iPad | [通用 IPA](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-161/OOTD-1.1.0-161-iPhone-iPad.ipa) |
 
 两包均使用 Apple 开发签名，安装受证书、描述文件和设备注册范围限制。签名中含开发者和已注册设备标识，请保持仓库私有。移动端描述文件有效期至 2027 年 11 月 10 日，Mac 端至 2027 年 12 月 10 日，证书可能提前失效。
+
+## 试衣镜默认模特
+
+女士衣橱默认使用新棚拍女模，男士衣橱默认使用黑毛衣男模。两张照片均为 1728 × 2304。新包不包含旧版的三张模特照片。已有衣橱仍优先使用用户自行选定的模特。
 
 ## 数据范围
 
@@ -18,7 +22,7 @@
 
 ## 核对下载文件
 
-将两个安装包和 [SHA256SUMS.txt](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-157/SHA256SUMS.txt) 保存在同一目录，在该目录执行以下命令。
+将两个安装包和 [SHA256SUMS.txt](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-161/SHA256SUMS.txt) 保存在同一目录，在该目录执行以下命令。
 
 ```sh
 shasum -a 256 -c SHA256SUMS.txt
