@@ -2,7 +2,7 @@
 
 用照片整理衣物、组合穿搭，或在试衣镜里试穿。首次打开会创建「我的衣橱」和「男士衣橱」，分别配有浅木和胡桃木实景。两边的衣物和品牌列表都从空白开始。
 
-**[下载嗷嗷衣橱 1.1.0（164）Mac 公证版](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-164/OOTD-1.1.0-164-Mac-Notarized.zip)**　·　[发布说明](https://github.com/Jiaranbb/ootd/releases/tag/v1.1.0-164)　·　[SHA-256 校验文件](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-164/OOTD-1.1.0-164-Mac-Notarized.zip.sha256.txt)
+**[下载嗷嗷衣橱 1.1.1（166）Mac 公证版](https://github.com/Jiaranbb/ootd/releases/download/v1.1.1-166/OOTD-1.1.1-166-Mac-Notarized.zip)**　·　[发布说明](https://github.com/Jiaranbb/ootd/releases/tag/v1.1.1-166)　·　[SHA-256 校验文件](https://github.com/Jiaranbb/ootd/releases/download/v1.1.1-166/OOTD-1.1.1-166-Mac-Notarized.zip.sha256.txt)
 
 适用于配备 Apple 芯片且运行 macOS 26.0 或更高版本的 Mac。安装包已使用 Developer ID 签名并通过 Apple 公证。本仓库仅提供 Mac 下载。
 
@@ -16,9 +16,15 @@
 
 ## 获取更新
 
-当前版本需要手动更新。登录 GitHub 后，在本仓库右上方选择 **Watch → Custom → Releases** 并保存，即可订阅新版本通知。也可以直接查看[最新发布页](https://github.com/Jiaranbb/ootd/releases/latest)。
+**从 1.1.0（164）或更早版本升级**，请先保存编辑并退出应用。下载新版并解压，用它替换「应用程序」中的旧版即可。请保留原有衣橱数据目录。
 
-更新前请保存当前编辑并退出「嗷嗷衣橱」。下载并解压新版，用它替换「应用程序」中的旧版，保留原有衣橱数据。
+**从 1.1.1（166）开始**，应用启动时会向 GitHub 检查更新。发现新版本后，可以查看更新内容，选择「立即更新」或「稍后提醒」。确认后应用会下载并验证签名，安装后重新打开。也可在「设置 → 检查更新」手动检查。更新只替换应用，保留衣橱、照片和偏好设置。
+
+检查版本时不会上传衣物、照片或服务密钥。发布页中的 `appcast.xml` 是应用读取的更新清单，手动安装只需要下载 ZIP。
+
+## 联系作者
+
+打开「设置 → 联系作者」，可以给嘉然写邮件或查看社交主页。应用和系统版本由你选择是否附上，邮件由你确认发送。
 
 ## 数据与隐私
 
@@ -31,5 +37,5 @@
 将安装包与校验文件保存到同一文件夹，在该文件夹的终端里运行以下命令。
 
 ```sh
-shasum -a 256 -c OOTD-1.1.0-164-Mac-Notarized.zip.sha256.txt
+shasum -a 256 -c OOTD-1.1.1-166-Mac-Notarized.zip.sha256.txt
 ```
