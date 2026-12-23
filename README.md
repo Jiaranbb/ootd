@@ -4,10 +4,12 @@
 
 | 设备 | 安装包 |
 | --- | --- |
-| Apple 芯片 Mac | [Mac Catalyst ZIP](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-164/OOTD-1.1.0-164-Mac.zip) |
+| Apple 芯片 Mac（macOS 26.0 或更高版本） | [已公证 Mac ZIP](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-164/OOTD-1.1.0-164-Mac-Notarized.zip) |
 | iPhone 和 iPad | [通用 IPA](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-164/OOTD-1.1.0-164-iPhone-iPad.ipa) |
 
-两包均使用 Apple 开发签名，安装受证书、描述文件和设备注册范围限制。签名中含开发者和已注册设备标识，请保持仓库私有。Mac 版未经 Apple 公证。
+Mac 版使用 Developer ID 签名，已通过 Apple 公证并附带公证票据。请下载文件名以「Mac-Notarized.zip」结尾的版本，解压后将「嗷嗷衣橱」拖到「应用程序」。同一发布页保留的「Mac.zip」是旧开发签名包。
+
+iPhone、iPad 的通用 IPA 仍使用 Apple 开发签名，安装受证书、描述文件和设备注册范围限制。开发签名包包含开发者和已注册设备标识，请保持仓库私有。
 
 ## 首次打开
 
@@ -33,8 +35,10 @@
 
 ## 核对下载文件
 
-将两个安装包和 [SHA256SUMS.txt](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-164/SHA256SUMS.txt) 保存在同一目录，在该目录执行以下命令。
+Mac 版请将公证包和[专用校验文件](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-164/OOTD-1.1.0-164-Mac-Notarized.zip.sha256.txt)保存在同一目录，在该目录执行以下命令。
 
 ```sh
-shasum -a 256 -c SHA256SUMS.txt
+shasum -a 256 -c OOTD-1.1.0-164-Mac-Notarized.zip.sha256.txt
 ```
+
+[原校验清单](https://github.com/Jiaranbb/ootd/releases/download/v1.1.0-164/SHA256SUMS.txt)适用于 iPhone、iPad 的通用 IPA 和保留的 Mac 开发签名包。
