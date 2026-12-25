@@ -8,7 +8,7 @@
 
 **[Download for Mac (DMG)](https://github.com/Jiaranbb/ootd/releases/download/v1.1.2-180/OOTD-1.1.2-180-Mac.dmg)** · **[Watch the demo](https://c.aoao.ai/ootd/#demo)** · [Install and update](#install-and-update) · [Feedback](https://github.com/Jiaranbb/ootd/issues) · [简体中文](README.md)
 
-**Bring your walk-in closet to your Mac. Slide along the rail to find what you want to wear.**
+**OOTD is a wardrobe app for Mac that lets you organize clothes from photos, try on outfits with AI and track what you wear each day in a calendar.**
 
 **Hands-on video guide on Xiaohongshu** · [How AI helped me build my dream closet](https://xhslink.com/o/A30BqJxScFL) (in Chinese)
 

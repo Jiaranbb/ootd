@@ -8,7 +8,7 @@
 
 **[下载 Mac 版（DMG）](https://github.com/Jiaranbb/ootd/releases/download/v1.1.2-180/OOTD-1.1.2-180-Mac.dmg)** · **[官网演示](https://c.aoao.ai/ootd/#demo)** · [安装与更新](#安装与更新) · [问题反馈](https://github.com/Jiaranbb/ootd/issues) · [English](README.en.md)
 
-**把衣帽间装进屏幕。轻轻一划，翻到想穿的那件。**
+**嗷嗷衣橱是一款 Mac 衣橱管理应用，帮你用照片整理衣物、用 AI 试穿搭配、用日历记录每天穿什么。**
 
 **小红书实机视频讲解** · [向 AI 许愿后，我终于拥有了梦中情橱](https://xhslink.com/o/A30BqJxScFL)
 
