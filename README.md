@@ -2,17 +2,17 @@
 
 用照片整理衣物、组合穿搭，或在试衣镜里试穿。首次打开会创建「我的衣橱」和「男士衣橱」，分别配有浅木和胡桃木实景。两边的衣物和品牌列表都从空白开始。
 
-**[下载嗷嗷衣橱 1.1.1（166）Mac 版（DMG）](https://github.com/Jiaranbb/ootd/releases/download/v1.1.1-166/OOTD-1.1.1-166-Mac.dmg)**　·　[发布说明](https://github.com/Jiaranbb/ootd/releases/tag/v1.1.1-166)　·　[SHA-256 校验文件](https://github.com/Jiaranbb/ootd/releases/download/v1.1.1-166/OOTD-1.1.1-166-Mac.dmg.sha256.txt)
+**[下载嗷嗷衣橱 1.1.2（180）Mac 安装包（DMG）](https://github.com/Jiaranbb/ootd/releases/download/v1.1.2-180/OOTD-1.1.2-180-Mac.dmg)**　·　[发布说明](https://github.com/Jiaranbb/ootd/releases/tag/v1.1.2-180)　·　[SHA-256 校验文件](https://github.com/Jiaranbb/ootd/releases/download/v1.1.2-180/OOTD-1.1.2-180-Mac.dmg.sha256.txt)
 
 适用于配备 Apple 芯片且运行 macOS 26.0 或更高版本的 Mac。安装包已使用 Developer ID 签名并通过 Apple 公证。本仓库仅提供 Mac 下载。
 
 ## 安装
 
-1. 下载并双击打开 `OOTD-1.1.1-166-Mac.dmg`。
+1. 下载并双击打开 `OOTD-1.1.2-180-Mac.dmg`。
 2. 将「嗷嗷衣橱」拖到右侧「应用程序」（Applications）文件夹，等拷贝完成。
 3. 推出「嗷嗷衣橱」磁盘映像，从「应用程序」启动嗷嗷衣橱。
 
-如果已经安装 1.1.1（166），不用重新安装。DMG 和 ZIP 内的应用完全相同。
+已经安装 GitHub 版 1.1.1（166）的用户可直接在应用内更新。保存正在编辑的内容，重新打开应用，看到提示后点「立即更新」，也可以前往「设置 → 检查更新」。
 
 ## 获取更新
 
@@ -37,5 +37,5 @@
 将安装包与校验文件保存到同一文件夹，在该文件夹的终端里运行以下命令。
 
 ```sh
-shasum -a 256 -c OOTD-1.1.1-166-Mac.dmg.sha256.txt
+shasum -a 256 -c OOTD-1.1.2-180-Mac.dmg.sha256.txt
 ```
