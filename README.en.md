@@ -8,13 +8,13 @@
 
 **[Download for Mac (DMG)](https://github.com/Jiaranbb/ootd/releases/download/v1.1.2-180/OOTD-1.1.2-180-Mac.dmg)** · **[Watch the demo](https://c.aoao.ai/ootd/#demo)** · [Install and update](#install-and-update) · [Feedback](https://github.com/Jiaranbb/ootd/issues) · [简体中文](README.md)
 
-**OOTD is a wardrobe app for Mac that lets you organize clothes from photos, try on outfits with AI and track what you wear each day in a calendar.**
+**OOTD is a free wardrobe app for Mac that lets you try outfits on custom models with AI, turn photos into flat lays in one click, log daily outfits in a calendar, and explore detailed wardrobe statistics.**
 
 **Hands-on video guide on Xiaohongshu** · [How AI helped me build my dream closet](https://xhslink.com/o/A30BqJxScFL) (in Chinese)
 
 > **OOTD is completely free.** AI try-ons and AI cutouts require your own API key. The app stores it only on your device.
 >
-> I currently recommend Google’s **Nano Banana 3**. It gives me the best results. [Google’s standard image output rates](https://aistudio.google.com/docs/pricing#gemini-nano-banana-3) are **US$0.0336** per 1K image and **US$0.0504** per 2K image.
+> I currently recommend Google’s **Nano Banana 3**. It gives me the best results. In my tests, generating one virtual try-on image cost about **$0.05**.
 >
 > If you subscribe to Google AI Pro or Ultra, remember to [claim your monthly credits for the Gemini API](https://developers.google.com/profile/help/benefits). They cover my everyday use!
 
