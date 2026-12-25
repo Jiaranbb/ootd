@@ -14,7 +14,7 @@
 
 > **嗷嗷衣橱完全免费。** 使用 AI 试穿和 AI 抠图需要填入自己的 API 密钥（仅存于本地）。
 >
-> 目前我推荐谷歌的 **Nano Banana 3** 模型，效果最好。[生成一张 1K～2K 图片](https://aistudio.google.com/docs/pricing#gemini-nano-banana-3)约 **0.2～0.4 元**。
+> 目前我推荐谷歌的 **Nano Banana 3** 模型，效果最好。[按谷歌标准定价](https://aistudio.google.com/docs/pricing#gemini-nano-banana-3)，1K 图片输出费为每张 **0.0336 美元**，2K 为每张 **0.0504 美元**。
 >
 > 订阅了 Google AI Pro 或 Ultra 的朋友，记得去[领取每月赠送的 API 额度](https://developers.google.com/profile/help/benefits?hl=zh-cn)！我日常用这些额度就够了。
 

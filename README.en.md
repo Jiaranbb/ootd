@@ -14,7 +14,7 @@
 
 > **OOTD is completely free.** AI try-ons and AI cutouts require your own API key. The app stores it only on your device.
 >
-> I currently recommend Google’s **Nano Banana 3**. It gives me the best results and costs about **CNY 0.20–0.40** per [1K or 2K image](https://aistudio.google.com/docs/pricing#gemini-nano-banana-3).
+> I currently recommend Google’s **Nano Banana 3**. It gives me the best results. [Google’s standard image output rates](https://aistudio.google.com/docs/pricing#gemini-nano-banana-3) are **US$0.0336** per 1K image and **US$0.0504** per 2K image.
 >
 > If you subscribe to Google AI Pro or Ultra, remember to [claim your monthly credits for the Gemini API](https://developers.google.com/profile/help/benefits). They cover my everyday use!
 
