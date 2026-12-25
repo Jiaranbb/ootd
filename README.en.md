@@ -10,6 +10,14 @@
 
 **Bring your walk-in closet to your Mac. Slide along the rail to find what you want to wear.**
 
+**Hands-on video guide on Xiaohongshu** · [How AI helped me build my dream closet](https://xhslink.com/o/A30BqJxScFL) (in Chinese)
+
+> **OOTD is completely free.** AI try-ons and AI cutouts require your own API key. The app stores it only on your device.
+>
+> I currently recommend Google’s **Nano Banana 3**. It gives me the best results and costs about **CNY 0.20–0.40** per [1K or 2K image](https://aistudio.google.com/docs/pricing#gemini-nano-banana-3).
+>
+> If you subscribe to Google AI Pro or Ultra, remember to [claim your monthly credits for the Gemini API](https://developers.google.com/profile/help/benefits). They cover my everyday use!
+
 [![Browse the clothes rail and open the jewelry drawer. Click to watch the full demo.](assets/wardrobe.webp)](https://c.aoao.ai/ootd/#demo)
 
 [Walk-in closet](https://c.aoao.ai/ootd/media/wardrobe.mp4) · [Virtual try-on](https://c.aoao.ai/ootd/media/mirror.mp4) · [Outfits & OOTD](https://c.aoao.ai/ootd/media/looks.mp4) · [Photo cutout](https://c.aoao.ai/ootd/media/extract.mp4)
@@ -144,6 +152,8 @@ shasum -a 256 -c OOTD-1.1.2-180-Mac.dmg.sha256.txt
 <a href="https://c.aoao.ai/"><img src="assets/jiaran.png" width="101" alt="Jiaran"></a>
 
 **[Jiaran](https://c.aoao.ai/)** · WeChat Official Account 嘉然学习笔记 · WeChat `evadebot` · [X @_jiaran](https://x.com/_jiaran) · [Xiaohongshu](https://xhslink.cn/o/AHiKszotefc) · [GitHub](https://github.com/Jiaranbb) · [contact@aoao.ai](mailto:contact@aoao.ai)
+
+If you like OOTD and want to support my work, just **like, save and comment on** [my Xiaohongshu video](https://xhslink.com/o/A30BqJxScFL). Thank you!
 
 Open 设置 → 联系作者 to email Jiaran. You choose whether to include app and system versions and confirm before sending.
 

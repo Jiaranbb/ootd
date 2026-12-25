@@ -10,6 +10,14 @@
 
 **把衣帽间装进屏幕。轻轻一划，翻到想穿的那件。**
 
+**小红书实机视频讲解** · [向 AI 许愿后，我终于拥有了梦中情橱](https://xhslink.com/o/A30BqJxScFL)
+
+> **嗷嗷衣橱完全免费。** 使用 AI 试穿和 AI 抠图需要填入自己的 API 密钥（仅存于本地）。
+>
+> 目前我推荐谷歌的 **Nano Banana 3** 模型，效果最好。[生成一张 1K～2K 图片](https://aistudio.google.com/docs/pricing#gemini-nano-banana-3)约 **0.2～0.4 元**。
+>
+> 订阅了 Google AI Pro 或 Ultra 的朋友，记得去[领取每月赠送的 API 额度](https://developers.google.com/profile/help/benefits?hl=zh-cn)！我日常用这些额度就够了。
+
 [![实景衣帽间演示，滑过衣架逐件翻看，再拉开首饰柜挑选配饰。点击查看官网高清演示。](assets/wardrobe.webp)](https://c.aoao.ai/ootd/#demo)
 
 [实景衣橱](https://c.aoao.ai/ootd/media/wardrobe.mp4) · [试衣镜：上身换装](https://c.aoao.ai/ootd/media/mirror.mp4) · [搭配 & OOTD](https://c.aoao.ai/ootd/media/looks.mp4) · [一键抠图](https://c.aoao.ai/ootd/media/extract.mp4)
@@ -144,6 +152,8 @@ shasum -a 256 -c OOTD-1.1.2-180-Mac.dmg.sha256.txt
 <a href="https://c.aoao.ai/"><img src="assets/jiaran.png" width="101" alt="Jiaran"></a>
 
 **[嘉然 Jiaran](https://c.aoao.ai/)** · 公众号「嘉然学习笔记」 · 微信 `evadebot` · [X @_jiaran](https://x.com/_jiaran) · [小红书](https://xhslink.cn/o/AHiKszotefc) · [GitHub](https://github.com/Jiaranbb) · [contact@aoao.ai](mailto:contact@aoao.ai)
+
+如果你喜欢嗷嗷衣橱，想支持我，给[这条小红书视频](https://xhslink.com/o/A30BqJxScFL)来个三连就好啦。**点赞、收藏、评论**，谢谢你！
 
 在「设置 → 联系作者」里可以给嘉然写邮件，自行选择是否附上应用与系统版本，确认后再发送。
 
