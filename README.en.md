@@ -8,11 +8,13 @@
 
 **[Download for Mac (DMG)](https://github.com/Jiaranbb/ootd/releases/download/v1.1.2-180/OOTD-1.1.2-180-Mac.dmg)** · **[Watch the demo](https://c.aoao.ai/ootd/#demo)** · [Install and update](#install-and-update) · [Feedback](https://github.com/Jiaranbb/ootd/issues) · [简体中文](README.md)
 
-**OOTD is a free wardrobe app for Mac that lets you try outfits on custom models with AI, turn photos into flat lays in one click, log daily outfits in a calendar, and explore detailed wardrobe statistics.**
+**OOTD is a Mac wardrobe app that lets you try outfits on custom models with AI, turn photos into flat lays in one click, log daily outfits in a calendar, and explore detailed wardrobe statistics.**
 
 **Hands-on video guide on Xiaohongshu** · [How AI helped me build my dream closet](https://xhslink.com/o/A30BqJxScFL) (in Chinese)
 
-> **OOTD is completely free.** AI try-ons and AI cutouts require your own API key. The app stores it only on your device.
+> **[Free for personal use. Commercial use requires prior authorization.](LICENSE)** [Contact the author](mailto:contact@aoao.ai) for a commercial license.
+>
+> AI try-ons and AI cutouts require your own API key. The app stores it only on your device.
 >
 > I currently recommend Google’s **Nano Banana 3**. It gives me the best results. In my tests, generating one virtual try-on image cost about **$0.05**.
 >

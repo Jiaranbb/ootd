@@ -8,11 +8,13 @@
 
 **[下载 Mac 版（DMG）](https://github.com/Jiaranbb/ootd/releases/download/v1.1.2-180/OOTD-1.1.2-180-Mac.dmg)** · **[官网演示](https://c.aoao.ai/ootd/#demo)** · [安装与更新](#安装与更新) · [问题反馈](https://github.com/Jiaranbb/ootd/issues) · [English](README.en.md)
 
-**嗷嗷衣橱是一款免费的 Mac 衣橱管理应用，支持自定义模特上身试穿、从照片一键生成平铺图，用日历记录每日穿搭，以及完善的统计功能**
+**嗷嗷衣橱是一款 Mac 衣橱管理应用，支持自定义模特上身试穿、从照片一键生成平铺图，用日历记录每日穿搭，以及完善的统计功能**
 
 **小红书实机视频讲解** · [向 AI 许愿后，我终于拥有了梦中情橱](https://xhslink.com/o/A30BqJxScFL)
 
-> **嗷嗷衣橱完全免费。** 使用 AI 试穿和 AI 抠图需要填入自己的 API 密钥（仅存于本地）。
+> **[个人使用免费，商用需授权](LICENSE)。** [联系作者](mailto:contact@aoao.ai)申请商用授权。
+>
+> 使用 AI 试穿和 AI 抠图需要填入自己的 API 密钥（仅存于本地）。
 >
 > 目前我推荐谷歌的 **Nano Banana 3** 模型，效果最好。实测生成一张试穿图的成本约为 **$0.05**。
 >
